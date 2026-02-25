@@ -32,6 +32,7 @@ It ingests log chunks into a local ChromaDB vector store, retrieves relevant chu
    ```bash
    pip install -r requirements.txt
    ```
+3. Unzip access-log.zip and rename it to access.log.
 
 ## Configuration (required)
 
