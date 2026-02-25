@@ -32,7 +32,9 @@ It ingests log chunks into a local ChromaDB vector store, retrieves relevant chu
    ```bash
    pip install -r requirements.txt
    ```
-3. Unzip access-log.zip and rename it to access.log.
+3. Setup the data file
+   Download the zip file from https://www.kaggle.com/datasets/eliasdabbas/web-server-access-logs
+   Unzip the file and nake sure the name of the file is "access.log".
 
 ## Configuration (required)
 
